@@ -1,0 +1,26 @@
+# Modern DevOps Pipeline - Dependencies
+# Minimal dependencies for demo
+
+# Core (for demo)
+# No external dependencies needed for basic demo!
+
+# Production Dependencies (commented out for demo)
+# docker>=6.0.0
+# kubernetes>=25.0.0
+# pytest>=7.4.0
+# pytest-cov>=4.1.0
+
+# CI/CD Tools
+# github-actions>=1.0.0
+# jenkins-api>=1.8.0
+
+# Monitoring
+# prometheus-client>=0.17.0
+# grafana-api>=1.0.0
+
+# Cloud (AWS)
+# boto3>=1.28.0
+# awscli>=1.29.0
+
+# Note: This demo runs without any dependencies!
+# Just Python 3.9+ required for the demonstration.
